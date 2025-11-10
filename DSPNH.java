@@ -438,35 +438,10 @@ class DSPNH {
             System.out.println("Loi khi doc file: " + e.getMessage());
         }
     }
-
-    //tong theo nam va ncc
-    public void TongTienTheoNamVaNCC() {
-        String[] dsncc = new String[0];
-        double[] tongtien = new double[0];
-        int dem = 0;
-        String nam;
-        boolean found = false;
-        System.out.println("Nhap nam: ");
-        nam = sc.nextLine();
-        for (int i = 0; i < n; i++) {
-            String ncc = dspnh[i].getMaNCC();
-            double tongtien2 = dspnh[i].getTongTien();
-            String[] ngaypnh = dspnh[i].getNgay().split("/");
-            String nampnh = ngaypnh[2];
-            if (nampnh.equals(nam)) {
-                for (int j = 0; j < dem; dem++) {
-                    if (dsncc[j].equals(ncc)) {
-                        tongtien[j] += tongtien2;
-                        found = true;
-                    }
-                    if (!found) {
-                        dsncc = Arrays.copyOf(dsncc, dem + 1);
-                        tongtien = Arrays.copyOf(tongtien, dem + 1);
-                        dsncc[dem] = ncc;
-                        tongtien[dem] = tongtien2;
-                        dem++;
-                    }
-                }
-            }
-        }
+    public void hello()
+    {
+        System.out.println("Hello World!");
+        System.out.println("This is DSPNH class.");
+        System.out.println("Have a nice day!");
+    }
 }
