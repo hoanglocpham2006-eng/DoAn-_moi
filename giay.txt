@@ -1,0 +1,31 @@
+=== DANH SACH GIAY ===
+Thong tin san pham 1:
+BATA | Ma: 100 | Ten: a | Size: 1 | Don gia: 100000.0 | SL: 8 | Mau: do | Loai de: cs | So day: 1 | Trong luong: 1.0
+
+Thong tin san pham 2:
+SANDAL | Ma: 101 | Ten: b | Size: 2 | Don gia: 200000.0 | SL: 5 | Mau: do | Loai de: cs | Kieu quai: ngang | Do cao de: 2.0
+
+Thong tin san pham 3:
+SANDAL | Ma: 103 | Ten: c | Size: 3 | Don gia: 300000.0 | SL: 40 | Mau: cam | Loai de: cs | Kieu quai: ngang | Do cao de: 3.0
+
+Thong tin san pham 4:
+BATA | Ma: 104 | Ten: d | Size: 4 | Don gia: 400000.0 | SL: 19 | Mau: den | Loai de: cs | So day: 4 | Trong luong: 4.0
+
+Thong tin san pham 5:
+SANDAL | Ma: 105 | Ten: e | Size: 5 | Don gia: 500000.0 | SL: 9 | Mau: xanh la | Loai de: cs | Kieu quai: ngang | Do cao de: 2.0
+
+Thong tin san pham 6:
+SANDAL | Ma: 106 | Ten: f | Size: 3 | Don gia: 100000.0 | SL: 2 | Mau: tim | Loai de: cs | Kieu quai: ngang | Do cao de: 2.0
+
+Thong tin san pham 7:
+BATA | Ma: 107 | Ten: g | Size: 3 | Don gia: 200000.0 | SL: 3 | Mau: xanh duong | Loai de: cs | So day: 6 | Trong luong: 3.0
+
+Thong tin san pham 8:
+BATA | Ma: 108 | Ten: h | Size: 3 | Don gia: 300000.0 | SL: 11 | Mau: xam | Loai de: cs | So day: 4 | Trong luong: 2.0
+
+Thong tin san pham 9:
+SANDAL | Ma: 109 | Ten: i | Size: 4 | Don gia: 400000.0 | SL: 1 | Mau: vang | Loai de: cs | Kieu quai: ngang | Do cao de: 3.0
+
+Thong tin san pham 10:
+SANDAL | Ma: 110 | Ten: k | Size: 4 | Don gia: 500000.0 | SL: 5 | Mau: kem | Loai de: cs | Kieu quai: ngang | Do cao de: 2.0
+

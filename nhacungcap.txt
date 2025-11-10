@@ -1,0 +1,8 @@
+NCC01|Nike|0337808331|B6/7
+NCC02|Adidas|08762455613|B5/2
+NCC03|Công ty TNHH Giày Thể Thao Việt|0901234567|123 Đường Lê Lợi, Quận 1, TP.HCM
+NCC04|Công ty Cổ Phần Giày Da Hà Nội|0912345678|456 Phố Huế, Hai Bà Trưng, Hà Nội
+NCC05|Công ty TNHH Giày Sneaker Pro|0923456789|789 Đường Nguyễn Huệ, Quận 1, TP.HCM
+NCC06|Công ty TNHH Giày Thời Trang Luxury|0934567890|321 Đường Trần Phú, Hải Châu, Đà Nẵng
+NCC07|Công ty Cổ Phần Giày Thể Thao Quốc Tế|0945678901|654 Đường Hoàng Diệu, Quận 4, TP.HCM
+NCC08|Công ty TNHH Giày Dép Miền Nam|0956789012|987 Đường 3 Tháng 2, Quận 10, TP.HCM
